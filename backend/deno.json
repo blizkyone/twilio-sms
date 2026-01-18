@@ -1,0 +1,20 @@
+{
+  "tasks": {
+    "dev": "deno run --allow-net --allow-env --allow-read --allow-write --allow-sys --watch src/server.ts",
+    "start": "deno run --allow-net --allow-env --allow-read --allow-write --allow-sys src/server.ts"
+  },
+  "imports": {
+    "@std/dotenv": "jsr:@std/dotenv@^0.225.0",
+    "@hapi/hapi": "npm:@hapi/hapi@^21.3.0",
+    "@hapi/inert": "npm:@hapi/inert@^7.1.0",
+    "twilio": "npm:twilio@^5.0.0",
+    "xlsx": "npm:xlsx@^0.18.5",
+    "std/": "https://deno.land/std@0.220.0/",
+    "jose": "npm:jose@^5.2.0"
+  },
+  "compilerOptions": {
+    "strict": true,
+    "noImplicitAny": true,
+    "lib": ["deno.window", "deno.ns", "esnext"]
+  }
+}

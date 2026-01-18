@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Environment files (contain secrets!)
+.env
+.env.local
+.env*.local
+backend/.env
+backend/.env.local
+frontend/.env
+frontend/.env.local
+
+# Build output
+static/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Deno
+deno.lock
+
+# Logs
+*.log
+npm-debug.log*
